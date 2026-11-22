@@ -4602,6 +4602,40 @@
       "Locked": false,
       "EpilepsyWarning": false,
       "LastUpdate": 1794714412
+    },
+    {
+      "Parts": [
+        "https://raw.githubusercontent.com/PrestoPesto/pesto-ultrakill/525426b6a016af5753c151c576fd48ddab951df7/A_Young_Machine.angry"
+      ],
+      "Updates": [
+        {
+          "Date": 1795316832,
+          "Hash": "bec1b6f2e31646a458d4262629c3dfd8",
+          "Message": "Initial upload."
+        }
+      ],
+      "Levels": [
+        {
+          "requiredCompletedLevelIdsForUnlock": [],
+          "requiredDllNames": [],
+          "LevelName": "A Young Machine",
+          "LevelId": "presto.findmycat",
+          "isSecretLevel": false,
+          "secretCount": 0,
+          "levelChallengeEnabled": true,
+          "levelChallengeText": "FEED THE CAT"
+        }
+      ],
+      "Name": "A Young Machine",
+      "Author": "PrestoPesto",
+      "Size": 39502378,
+      "Guid": "adb9046a0076b8a4c8412a1499f0f730",
+      "Hash": "bec1b6f2e31646a458d4262629c3dfd8",
+      "FileMD5": "c1a8fef7287df04ad834a24a8dcf93ea",
+      "ThumbnailHash": "179109a8a66c2f066b443236ce675a15",
+      "Locked": false,
+      "EpilepsyWarning": false,
+      "LastUpdate": 1795316832
     }
   ]
 }
