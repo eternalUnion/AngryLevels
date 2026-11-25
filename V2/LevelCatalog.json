@@ -4121,10 +4121,9 @@
     },
     {
       "Parts": [
-        "https://raw.githubusercontent.com/GreenapplegreenappleUK/Regicide/55d146a7052cf026884da7201fba50ced718ddc1/REGICIDE.png",
-        "https://raw.githubusercontent.com/GreenapplegreenappleUK/Regicide/55d146a7052cf026884da7201fba50ced718ddc1/REGICIDE.angry1",
-        "https://raw.githubusercontent.com/GreenapplegreenappleUK/Regicide/55d146a7052cf026884da7201fba50ced718ddc1/REGICIDE.angry2",
-        "https://raw.githubusercontent.com/GreenapplegreenappleUK/Regicide/55d146a7052cf026884da7201fba50ced718ddc1/REGICIDE.angry3"
+        "https://raw.githubusercontent.com/GreenapplegreenappleUK/Regicide/b5d272791112c1f09a2c7e756d4ef173df48798a/REGICIDE.angry1",
+        "https://raw.githubusercontent.com/GreenapplegreenappleUK/Regicide/b5d272791112c1f09a2c7e756d4ef173df48798a/REGICIDE.angry2",
+        "https://raw.githubusercontent.com/GreenapplegreenappleUK/Regicide/b5d272791112c1f09a2c7e756d4ef173df48798a/REGICIDE.angry3"
       ],
       "Updates": [
         {
@@ -4136,6 +4135,11 @@
           "Date": 1793103811,
           "Hash": "aa4552ce9424622419fc4d45b48b5fe4",
           "Message": "Lowered S-rank style requirement (sorry about that!)\nFixed a bug where encounters for both paths could be triggered in the first room\nMade the checkpoint in the third room of the blue skull path harder to miss\nFixed a bug where a trigger in the first room was retaining collision even after being activated\nupdated localization files\nremoved herobrine"
+        },
+        {
+          "Date": 1795566737,
+          "Hash": "6952f834425181849b19b85bca1c1229",
+          "Message": "- Improved performance\n- Fixed various bugs\n- Meeper\n- I don't really remember specifics about what else, just that there were a lot of changes that were done a while ago and I'm way too busy right now to remember what they were so just assume the level is generally better in every way, probably."
         }
       ],
       "Levels": [
@@ -4152,14 +4156,14 @@
       ],
       "Name": "REGICIDE",
       "Author": "Green apples",
-      "Size": 66063742,
+      "Size": 68761292,
       "Guid": "745e9320f7a9a734aab9570561b14e74",
-      "Hash": "aa4552ce9424622419fc4d45b48b5fe4",
-      "FileMD5": "6602a7012570eaa788187220c545d601",
+      "Hash": "6952f834425181849b19b85bca1c1229",
+      "FileMD5": "489dcaeae99380af55b38517039872c7",
       "ThumbnailHash": "57a7402b957acde5e4fc8f2cb7eb69f0",
       "Locked": false,
       "EpilepsyWarning": false,
-      "LastUpdate": 1793103811
+      "LastUpdate": 1795566737
     },
     {
       "Parts": [
