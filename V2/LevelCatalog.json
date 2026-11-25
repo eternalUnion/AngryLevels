@@ -4609,13 +4609,18 @@
     },
     {
       "Parts": [
-        "https://raw.githubusercontent.com/PrestoPesto/pesto-ultrakill/525426b6a016af5753c151c576fd48ddab951df7/A_Young_Machine.angry"
+        "https://raw.githubusercontent.com/PrestoPesto/pesto-ultrakill/8cb5397194a8c4701bd111ec95a79d1f25dcc2cc/A_Young_Machine.angry"
       ],
       "Updates": [
         {
           "Date": 1795316832,
           "Hash": "bec1b6f2e31646a458d4262629c3dfd8",
           "Message": "Initial upload."
+        },
+        {
+          "Date": 1795566771,
+          "Hash": "debe3ace77a84084b93ed741fc86a1bd",
+          "Message": "- Added a new song for one character.\n\n- Fixed several spots where people could get stuck on/in geometry.\n\n- Fixed some unintentional out-of-bounds spots.\n\n- Made a third(?) attempt at fixing a rare dialogue trigger softlock. This one *should* work, but I have no idea how to reliably reproduce it to check.\n    - This fix might cause other slight issues such as overlapping dialogue, but they should all be *recoverable* rather than full *softlocks*.\n    - If this doesn't actually work, let me know; I haven't figured out how to reliably reproduce it.\n\n- Reworded a few potentially confusing/vague lines of dialogue and added a few more checks to prevent misleading directions.\n\n- Broke a fence."
         }
       ],
       "Levels": [
@@ -4632,14 +4637,14 @@
       ],
       "Name": "A Young Machine",
       "Author": "PrestoPesto",
-      "Size": 39502378,
+      "Size": 41631813,
       "Guid": "adb9046a0076b8a4c8412a1499f0f730",
-      "Hash": "bec1b6f2e31646a458d4262629c3dfd8",
-      "FileMD5": "c1a8fef7287df04ad834a24a8dcf93ea",
+      "Hash": "debe3ace77a84084b93ed741fc86a1bd",
+      "FileMD5": "30d7bdef3aa240e3ea4e67704b29270a",
       "ThumbnailHash": "179109a8a66c2f066b443236ce675a15",
       "Locked": false,
       "EpilepsyWarning": false,
-      "LastUpdate": 1795316832
+      "LastUpdate": 1795566771
     }
   ]
 }
