@@ -1858,7 +1858,7 @@
     },
     {
       "Parts": [
-        "https://raw.githubusercontent.com/PrestoPesto/pesto-ultrakill/904b5afd459abd7779673907819493318fc62128/Galleries%201.3.0/GALLERIES_AT_THE_END_OF_THE_WORLD.angry"
+        "https://raw.githubusercontent.com/PrestoPesto/pesto-ultrakill/66283a2224ea5d3d0ea0f90bc8ea004ce6ec22f9/Galleries/Galleries%201.3.2/GALLERIES_AT_THE_END_OF_THE_WORLD.angry"
       ],
       "Updates": [
         {
@@ -1880,6 +1880,11 @@
           "Date": 1776907136,
           "Hash": "2f3683e51f03ecf4098cdf9054f26217",
           "Message": "Version:\n   - Updated to Fraud, version 17b3\n\nFixes:\n   - Fixed speedrun skips not properly activating."
+        },
+        {
+          "Date": 1797096689,
+          "Hash": "985ba94bd4cb17343a4ed5d3a60ce6b6",
+          "Message": "- THE OPTIONS MENU WORKS NOW!!!!!!!!\n- That's basically it what else did I do uhhhhh\n- Fixed brief lag when loading music, and some other music not playing sometimes."
         }
       ],
       "Levels": [
@@ -1909,14 +1914,14 @@
       ],
       "Name": "GALLERIES AT THE END OF THE WORLD",
       "Author": "PrestoPesto",
-      "Size": 47855047,
+      "Size": 49878409,
       "Guid": "a9d6e67d9f77dbc4895aaefd9ec2ae19",
-      "Hash": "2f3683e51f03ecf4098cdf9054f26217",
-      "FileMD5": "bece04902c1b4ba6d501d84171452742",
+      "Hash": "985ba94bd4cb17343a4ed5d3a60ce6b6",
+      "FileMD5": "6f4d99afe6a0848163117b07c615c3f0",
       "ThumbnailHash": "bfadec202ee9fb49515d35fffb7cbe2d",
       "Locked": false,
       "EpilepsyWarning": false,
-      "LastUpdate": 1776907136
+      "LastUpdate": 1797096689
     },
     {
       "Parts": [
