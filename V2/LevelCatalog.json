@@ -4666,6 +4666,40 @@
       "Locked": false,
       "EpilepsyWarning": false,
       "LastUpdate": 1797096782
+    },
+    {
+      "Parts": [
+        "https://raw.githubusercontent.com/Broccolite358/images/ee4876813deacaa1ede723022bb0454a6f156ef1/A_Taste_of_Broccolite.angry"
+      ],
+      "Updates": [
+        {
+          "Date": 1797096862,
+          "Hash": "458833dc39125644fb1b44c1872c0f92",
+          "Message": "Initial upload."
+        }
+      ],
+      "Levels": [
+        {
+          "requiredCompletedLevelIdsForUnlock": [],
+          "requiredDllNames": [],
+          "LevelName": "SWEET DELICIOUS",
+          "LevelId": "brocco.levelname.bundle",
+          "isSecretLevel": false,
+          "secretCount": 0,
+          "levelChallengeEnabled": true,
+          "levelChallengeText": "DON'T KILL THE MINDFLAYER"
+        }
+      ],
+      "Name": "A TASTE OF BROCCOLITE",
+      "Author": "Broccolite",
+      "Size": 19877540,
+      "Guid": "1fd70531326f1df44a63b608dae86485",
+      "Hash": "458833dc39125644fb1b44c1872c0f92",
+      "FileMD5": "dc3a6f37260ac7b66e8ff620b330b561",
+      "ThumbnailHash": "f33f6a01388fafae86d57d4e7b3a34a5",
+      "Locked": false,
+      "EpilepsyWarning": false,
+      "LastUpdate": 1797096862
     }
   ]
 }
