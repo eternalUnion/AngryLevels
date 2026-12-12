@@ -4632,6 +4632,40 @@
       "Locked": false,
       "EpilepsyWarning": false,
       "LastUpdate": 1795566771
+    },
+    {
+      "Parts": [
+        "https://raw.githubusercontent.com/GreyWasTaken/GUNMETAL/86990acf1b049c98563b99044ceb53a976d3c34b/GUNMETAL.angry"
+      ],
+      "Updates": [
+        {
+          "Date": 1797096782,
+          "Hash": "88caf4cd91f776244995999eced904d7",
+          "Message": "Initial upload."
+        }
+      ],
+      "Levels": [
+        {
+          "requiredCompletedLevelIdsForUnlock": [],
+          "requiredDllNames": [],
+          "LevelName": "RUIN",
+          "LevelId": "grey.gunmetal.level1",
+          "isSecretLevel": false,
+          "secretCount": 2,
+          "levelChallengeEnabled": false,
+          "levelChallengeText": ""
+        }
+      ],
+      "Name": "GUNMETAL",
+      "Author": "grey",
+      "Size": 27590914,
+      "Guid": "81b2caa93777fb24ca41eaccfb379688",
+      "Hash": "88caf4cd91f776244995999eced904d7",
+      "FileMD5": "4b8e15b5164870e099ab1c1d56167080",
+      "ThumbnailHash": "6020514d258ecb8991127614f2d0cf55",
+      "Locked": false,
+      "EpilepsyWarning": false,
+      "LastUpdate": 1797096782
     }
   ]
 }
