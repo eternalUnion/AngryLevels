@@ -4734,6 +4734,40 @@
       "Locked": false,
       "EpilepsyWarning": false,
       "LastUpdate": 1797555153
+    },
+    {
+      "Parts": [
+        "https://raw.githubusercontent.com/boomcat111/NO-ROOM-FOR-MERCY-ultrakill-level/46c9f1d7192e7b04cf218a64ae7966bb894df521/NO_ROOM_FOR_MERCY.angry"
+      ],
+      "Updates": [
+        {
+          "Date": 1797555228,
+          "Hash": "a147bc88a0b42fb4594defa694724b16",
+          "Message": "Initial upload."
+        }
+      ],
+      "Levels": [
+        {
+          "requiredCompletedLevelIdsForUnlock": [],
+          "requiredDllNames": [],
+          "LevelName": "<color=\"red\">NO ROOM FOR MERCY</color>",
+          "LevelId": "luna.heresy.noroomformercy",
+          "isSecretLevel": false,
+          "secretCount": 0,
+          "levelChallengeEnabled": false,
+          "levelChallengeText": ""
+        }
+      ],
+      "Name": "NO ROOM FOR MERCY",
+      "Author": "Luna",
+      "Size": 15828801,
+      "Guid": "917aab82c7bface48a0c815e1abb4a1f",
+      "Hash": "a147bc88a0b42fb4594defa694724b16",
+      "FileMD5": "59ff310acee525fc0ce64aa28831b0ae",
+      "ThumbnailHash": "2c651f0521f5d0453e13c80b64db0c88",
+      "Locked": false,
+      "EpilepsyWarning": false,
+      "LastUpdate": 1797555228
     }
   ]
 }
