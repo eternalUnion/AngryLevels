@@ -4700,6 +4700,40 @@
       "Locked": false,
       "EpilepsyWarning": false,
       "LastUpdate": 1797096862
+    },
+    {
+      "Parts": [
+        "https://raw.githubusercontent.com/artza803/RudeFiles/e1180c1dab74e54368de90edcb7c8d9be34ca34d/memento%20mori/Memento-Mori.angry"
+      ],
+      "Updates": [
+        {
+          "Date": 1797555153,
+          "Hash": "553f684244f8a9f41a82c32ab88cb17f",
+          "Message": "Initial upload."
+        }
+      ],
+      "Levels": [
+        {
+          "requiredCompletedLevelIdsForUnlock": [],
+          "requiredDllNames": [],
+          "LevelName": "6-3: MEMENTO MORI",
+          "LevelId": "heresy.mementomori.63",
+          "isSecretLevel": false,
+          "secretCount": 2,
+          "levelChallengeEnabled": false,
+          "levelChallengeText": ""
+        }
+      ],
+      "Name": "MEMENTO MORI",
+      "Author": "artza.games",
+      "Size": 20962971,
+      "Guid": "e7f495a1c819f3b438d2b7afb245ea4e",
+      "Hash": "553f684244f8a9f41a82c32ab88cb17f",
+      "FileMD5": "f8b388e2ad1762b8dc643fc13d5e6413",
+      "ThumbnailHash": "b24966c4fcf872fa2942a25b4d905813",
+      "Locked": false,
+      "EpilepsyWarning": false,
+      "LastUpdate": 1797555153
     }
   ]
 }
