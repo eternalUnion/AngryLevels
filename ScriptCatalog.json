@@ -392,6 +392,14 @@
       "FileName": "Rdj4Procgen.Core.dll",
       "Hash": "cee0df6b91101eb13fd2ec4fb9db6a5b",
       "Size": 89088
+    },
+    {
+      "Updates": [
+        "680bce8fb2686bfb8e65f994084dd45d"
+      ],
+      "FileName": "CamelDancefloorUtils.dll",
+      "Hash": "680bce8fb2686bfb8e65f994084dd45d",
+      "Size": 7168
     }
   ]
 }
