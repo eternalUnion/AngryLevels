@@ -4020,7 +4020,7 @@
       "Hash": "2f7f5fa1b8e9e7d43870fe06767f9e92",
       "FileMD5": "0fdcab2ecdc0c2d90de52a19859c7836",
       "ThumbnailHash": "87e3258e73a4b38f8d5553b413ac7cd2",
-      "Locked": false,
+      "Locked": true,
       "EpilepsyWarning": false,
       "LastUpdate": 1794715261
     },
