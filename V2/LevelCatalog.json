@@ -4768,6 +4768,42 @@
       "Locked": false,
       "EpilepsyWarning": false,
       "LastUpdate": 1797555228
+    },
+    {
+      "Parts": [
+        "https://raw.githubusercontent.com/pagitlimith/GREED-ENCORE/6dc3c281fd6b4a27ed71958120a6245a83da2425/FINALGREED.angry"
+      ],
+      "Updates": [
+        {
+          "Date": 1797823514,
+          "Hash": "4d026875d936b1b4597f5b8a7f93606d",
+          "Message": "Initial upload."
+        }
+      ],
+      "Levels": [
+        {
+          "requiredCompletedLevelIdsForUnlock": [],
+          "requiredDllNames": [
+            "CamelDancefloorUtils.dll"
+          ],
+          "LevelName": "4-E: CAMEL DANCEFLOOR",
+          "LevelId": "pacilimith.greed.encore",
+          "isSecretLevel": false,
+          "secretCount": 0,
+          "levelChallengeEnabled": false,
+          "levelChallengeText": ""
+        }
+      ],
+      "Name": "GREED /// ENCORE",
+      "Author": "pacilimith",
+      "Size": 46575326,
+      "Guid": "3808cc6a66a3d784aa226f0177e6aa37",
+      "Hash": "4d026875d936b1b4597f5b8a7f93606d",
+      "FileMD5": "c86df1999dd691f2194b3bfed29a461e",
+      "ThumbnailHash": "eea6422292fc5e0a80fb1d7a1c2f880f",
+      "Locked": false,
+      "EpilepsyWarning": false,
+      "LastUpdate": 1797823514
     }
   ]
 }
