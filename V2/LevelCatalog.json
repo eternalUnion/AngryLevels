@@ -4771,13 +4771,18 @@
     },
     {
       "Parts": [
-        "https://raw.githubusercontent.com/pagitlimith/GREED-ENCORE/6dc3c281fd6b4a27ed71958120a6245a83da2425/FINALGREED.angry"
+        "https://raw.githubusercontent.com/pagitlimith/GREED-ENCORE/21aaf95112cdd3e228ea19a008394e9d7e37e542/FINALGREED.angry"
       ],
       "Updates": [
         {
           "Date": 1797823514,
           "Hash": "4d026875d936b1b4597f5b8a7f93606d",
           "Message": "Initial upload."
+        },
+        {
+          "Date": 1797962089,
+          "Hash": "3a2b7424dc54fd64d83213b283d47310",
+          "Message": "- Fixed issues regarding Insurrectionist behaviour (hopefully)\n- Rebalanced some of the arenas\n- Trimmed down on the amount idols unless absolutely necessary for the encounter\n- Updated Credits Terminal, including a Hall Of Fame and Shame\n- Added Tips Terminal for some arenas\n- Visual Improvements\n- Added V2"
         }
       ],
       "Levels": [
@@ -4796,14 +4801,14 @@
       ],
       "Name": "GREED /// ENCORE",
       "Author": "pacilimith",
-      "Size": 46575326,
+      "Size": 69502746,
       "Guid": "3808cc6a66a3d784aa226f0177e6aa37",
-      "Hash": "4d026875d936b1b4597f5b8a7f93606d",
-      "FileMD5": "c86df1999dd691f2194b3bfed29a461e",
+      "Hash": "3a2b7424dc54fd64d83213b283d47310",
+      "FileMD5": "cf3d03086279fac3b19f38257726855f",
       "ThumbnailHash": "eea6422292fc5e0a80fb1d7a1c2f880f",
       "Locked": false,
       "EpilepsyWarning": false,
-      "LastUpdate": 1797823514
+      "LastUpdate": 1797962089
     }
   ]
 }
